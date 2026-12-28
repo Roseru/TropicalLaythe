@@ -7,6 +7,7 @@ $root = (Resolve-Path -LiteralPath $GameRoot).Path
 $stock = (Resolve-Path -LiteralPath $StockRoot).Path
 $mod = Split-Path -Parent $PSScriptRoot
 $cc = "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe"
+
 $assemblies = @(
     'Assembly-CSharp', 'UnityEngine', 'UnityEngine.CoreModule', 'UnityEngine.PhysicsModule',
     'UnityEngine.AnimationModule', 'UnityEngine.ImageConversionModule', 'UnityEngine.AudioModule',

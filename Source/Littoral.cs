@@ -4,7 +4,7 @@ using Kopernicus.ConfigParser.Attributes;
 using Kopernicus.ConfigParser.Enumerations;
 [assembly: System.Reflection.AssemblyVersion("1.0.0.0")]
 [assembly: KSPAssembly("TropicalLaythe",1,0)]
-[assembly: System.Reflection.AssemblyInformationalVersion("1.0.0-rc.1")]
+[assembly: System.Reflection.AssemblyInformationalVersion("1.0.0")]
 [assembly: KSPAssemblyDependency("Kopernicus",1,0)]
 
 [RequireConfigType(ConfigType.Node)]
